@@ -107,7 +107,7 @@ public class Staff_Details extends javax.swing.JFrame {
 
         String url = "jdbc:mysql://localhost/library";
         String user = "root";
-        String pwd = "Satyendra@29";
+        String pwd = "Password";
         String query = "select * from staffs;";
 
         try {

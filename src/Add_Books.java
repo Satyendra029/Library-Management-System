@@ -143,7 +143,7 @@ public class Add_Books extends javax.swing.JFrame {
         // TODO add your handling code here:
         String url = "jdbc:mysql://localhost/library";
         String user = "root";
-        String pwd = "Satyendra@29";
+        String pwd = "Password";
 
         String query = "INSERT INTO books VALUES (?, ?, ?, ?, ?)";
 

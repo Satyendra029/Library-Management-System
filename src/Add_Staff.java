@@ -144,7 +144,7 @@ public class Add_Staff extends javax.swing.JFrame {
         // TODO add your handling code here:
         String url = "jdbc:mysql://localhost/library";
         String user = "root";
-        String pwd = "Satyendra@29";
+        String pwd = "Password";
         String query = "insert into staffs values (?,?,?)";
 
         String id = t1.getText();

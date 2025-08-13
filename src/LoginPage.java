@@ -115,7 +115,7 @@ public class LoginPage extends javax.swing.JFrame {
 //        JOptionPane.showMessageDialog(this, "Login Successful!");
         String url = "jdbc:mysql://localhost:3306/library?useSSL=false";
         String mysqlUser = "root";
-        String mysqlPwd = "Satyendra@29";
+        String mysqlPwd = "Password";
 
         String enteredPassword = new String(password.getPassword());
         String username = user.getText();

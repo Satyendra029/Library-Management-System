@@ -94,7 +94,7 @@ public class Remove_Staff extends javax.swing.JFrame {
         // TODO add your handling code here:
         String url = "jdbc:mysql://localhost/library";
         String user = "root";
-        String pwd = "Satyendra@29";
+        String pwd = "Password";
         String input = t1.getText();
         String query = "delete from staffs where staff_id='" + input + "' or name='" + input + "';";
 

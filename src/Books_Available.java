@@ -102,7 +102,7 @@ public class Books_Available extends javax.swing.JFrame {
 
         String url = "jdbc:mysql://localhost/library";
         String user = "root";
-        String pwd = "Satyendra@29";
+        String pwd = "Password";
         String query = "SELECT * FROM books;"; // Fixed: Correct SQL syntax
 
         try {

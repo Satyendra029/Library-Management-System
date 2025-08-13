@@ -124,7 +124,7 @@ public class Edit_Admin extends javax.swing.JFrame {
         // TODO add your handling code here:
         String url = "jdbc:mysql://localhost/library";
         String user = "root";
-        String pwd = "Satyendra@29";
+        String pwd = "Password";
         String id = t1.getText();
         String column = columnlist.getSelectedItem().toString();
         String query = "update admin set " + column + " = '" + id + "';";

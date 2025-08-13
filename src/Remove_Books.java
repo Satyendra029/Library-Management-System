@@ -98,7 +98,7 @@ public class Remove_Books extends javax.swing.JFrame {
         // TODO add your handling code here:
         String url = "jdbc:mysql://localhost/library";
         String user = "root";
-        String pwd = "Satyendra@29";
+        String pwd = "Password";
         String input = t1.getText();
         String query = "delete from books where book_id='" + input + "' or name='" + input + "';";
 
